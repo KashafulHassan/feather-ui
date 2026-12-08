@@ -1,0 +1,90 @@
+/* Feather demo — palette: Sky Blue / Cream White / Amber Red */
+:root {
+  --sky-blue: #1E9BF0;
+  --cream-white: #FFFEF7;
+  --amber-red: #FF4D00;
+  --ink: #1B2733;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--cream-white);
+  color: var(--ink);
+}
+
+.nav {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.nav a {
+  color: var(--sky-blue);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+.nav a.active { background: var(--sky-blue); color: #fff; }
+
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 4px rgba(27, 39, 51, 0.08);
+}
+h1 { margin-top: 0; }
+
+.row { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+
+.input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font: inherit;
+}
+.input:focus { outline: 2px solid var(--sky-blue); border-color: transparent; }
+
+.btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary { background: var(--sky-blue); color: #fff; }
+.btn-danger { background: var(--amber-red); color: #fff; }
+
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+.item .text { flex: 1; }
+.item .text.done { text-decoration: line-through; opacity: 0.55; }
+
+.check {
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  border: 2px solid var(--sky-blue);
+  background: #fff;
+  color: var(--sky-blue);
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hint { color: #777; font-size: 0.85rem; }
